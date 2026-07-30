@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavach | Child & Adolescent Online Safety Portal India</title>
+  <link rel="stylesheet" href="./style.css">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Top Emergency Helpline Ribbon -->
+  <div class="emergency-top-bar">
+    <div>
+      <strong>National Cyber Safety & Protection Helpline India</strong>
+    </div>
+    <div class="emergency-helplines">
+      <a href="tel:1098" class="helpline-pill">
+        <i data-lucide="phone"></i> Childline: <strong>1098</strong>
+      </a>
+      <a href="tel:1930" class="helpline-pill">
+        <i data-lucide="shield-alert"></i> Cyber Crime: <strong>1930</strong>
+      </a>
+      <a href="tel:181" class="helpline-pill">
+        <i data-lucide="heart-handshake"></i> Women & Child: <strong>181</strong>
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent-blue);"></i>
+        <div class="brand-text">
+          <span class="brand-title">KAVACH INDIA</span>
+          <span class="brand-subtitle">Child & Adolescent Cyber Safety</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Safety</a></li>
+        <li><a href="#threats" class="nav-link">Threats</a></li>
+        <li><a href="#tips" class="nav-link">Safety Tips</a></li>
+        <li><a href="#initiatives" class="nav-link">Govt Initiatives</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="report.html" class="nav-link">Report Incident</a></li>
+        <li id="navAuthButtons" style="display: flex; gap: 12px; align-items: center;">
+          <a href="login.html" class="nav-link">Login</a>
+          <a href="register.html" class="btn-nav btn-primary">Register</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+
+    <!-- High Impact Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-shapes">
+        <div class="shape-circle shape-1"></div>
+        <div class="shape-circle shape-2"></div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-text-col">
+          <div class="hero-badge">
+            <span class="badge-dot"></span> Official Public Awareness Portal India
+          </div>
+          <h1 class="hero-title">
+            Protecting India's Digital Future: <span>Online Safety for Children & Adolescents</span>
+          </h1>
+          <p class="hero-description">
+            Empowering children, parents, and educators with actionable knowledge, confidential reporting tools, and emergency helpline resources to build a secure online ecosystem.
+          </p>
+          <div class="hero-cta-group">
+            <a href="report.html" class="btn-nav btn-primary" style="padding: 14px 28px; font-size: 1rem;">
+              <i data-lucide="shield-alert"></i> Report Cyber Incident Confidential
+            </a>
+            <a href="#tips" class="btn-nav btn-outline" style="padding: 14px 28px; font-size: 1rem; color: #ffffff; border-color: rgba(255,255,255,0.4);">
+              <i data-lucide="book-open"></i> Safety Guidelines
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-preview">
+          <div style="text-align: center; margin-bottom: 24px;">
+            <i data-lucide="lock" style="width: 48px; height: 48px; color: #38bdf8; margin-bottom: 12px;"></i>
+            <h3 style="color: #ffffff; font-size: 1.4rem;">National Cyber Protection Shield</h3>
+            <p style="color: #cbd5e1; font-size: 0.9rem;">Instant helpline support and encrypted incident handling across India.</p>
+          </div>
+
+          <div class="hero-stats-mini">
+            <div class="mini-stat-item">
+              <span class="mini-stat-num">1098</span>
+              <span class="mini-stat-lbl">24/7 Childline Support</span>
+            </div>
+            <div class="mini-stat-item">
+              <span class="mini-stat-num">1930</span>
+              <span class="mini-stat-lbl">National Cyber Crime</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Statistics Banner -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="grid-4-col">
+          <div class="stat-box">
+            <div class="stat-number">100M+</div>
+            <div class="stat-label">Indian Children Online</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">65%</div>
+            <div class="stat-label">Access Smartphones Daily</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">1098</div>
+            <div class="stat-label">Toll-Free Helpline Emergency</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">28 States</div>
+            <div class="stat-label">National Coverage Network</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding" style="background-color: var(--surface-white);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Online Safety</span>
+          <h2 class="section-title">Safeguarding Young Minds in the Digital Era</h2>
+          <p class="section-subtitle">
+            With rapid digitalization across India, children are exposed to virtual learning, social networking, and gaming at an early age. Online safety ensures their wellbeing, privacy, and psychological safety.
+          </p>
+        </div>
+
+        <div class="grid-3-col">
+          <div class="card">
+            <div class="card-icon"><i data-lucide="eye"></i></div>
+            <h3 class="card-title">Digital Awareness</h3>
+            <p class="card-desc">Educating children about privacy boundaries, safe browsing habits, and recognizing manipulative online behavior early.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i data-lucide="user-check"></i></div>
+            <h3 class="card-title">Parental Guidance</h3>
+            <p class="card-desc">Equipping parents with tools, filters, and communication strategies to guide their children through safe technology usage.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i data-lucide="building-2"></i></div>
+            <h3 class="card-title">Institutional Support</h3>
+            <p class="card-desc">Collaborating with schools, cyber experts, and government agencies to enforce strict digital safety norms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Online Safety is Important -->
+    <section class="section-padding" style="background-color: var(--bg-light-grey);">
+      <div class="container">
+        <div class="grid-2-col" style="align-items: center;">
+          <div>
+            <span class="section-tag">Core Objective</span>
+            <h2 class="section-title">Why Online Safety Matters for Children</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">
+              Children and teenagers are often unaware of digital privacy risks, grooming, and financial exploitation. Promoting digital literacy helps build resilient internet habits.
+            </p>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+              <li style="display: flex; gap: 12px; align-items: flex-start;">
+                <i data-lucide="check-circle-2" style="color: var(--success-green); flex-shrink:0; margin-top:2px;"></i>
+                <span><strong>Proteated Identity & Privacy:</strong> Prevents unauthorized leakage of personal photos, school details, and home address.</span>
+              </li>
+              <li style="display: flex; gap: 12px; align-items: flex-start;">
+                <i data-lucide="check-circle-2" style="color: var(--success-green); flex-shrink:0; margin-top:2px;"></i>
+                <span><strong>Mental Wellbeing:</strong> Reduces risk of anxiety, depression, and self-harm caused by cyberbullying and harassment.</span>
+              </li>
+              <li style="display: flex; gap: 12px; align-items: flex-start;">
+                <i data-lucide="check-circle-2" style="color: var(--success-green); flex-shrink:0; margin-top:2px;"></i>
+                <span><strong>Financial Security:</strong> Safeguards parents from unauthorized in-game purchases and OTP gaming frauds.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div style="background: var(--surface-white); padding: 40px; border-radius: var(--radius-lg); border: 1px solid var(--card-border); box-shadow: var(--shadow-md);">
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+              <i data-lucide="shield" style="width: 40px; height: 40px; color: var(--accent-blue);"></i>
+              <div>
+                <h3 style="font-size: 1.2rem; color: var(--primary-navy);">Immediate Support Available</h3>
+                <span style="font-size: 0.85rem; color: var(--text-muted);">Confidential assistance across all Indian States</span>
+              </div>
+            </div>
+            <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 24px;">
+              If a child is facing online harassment, grooming, or blackmail, contact national authorities immediately or file a report through our portal.
+            </p>
+            <a href="report.html" class="btn-nav btn-primary btn-block">
+              <i data-lucide="file-text"></i> File Confidential Incident Report
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Common Online Threats -->
+    <section id="threats" class="section-padding" style="background-color: var(--surface-white);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Risk Management</span>
+          <h2 class="section-title">Common Online Threats Facing Adolescents</h2>
+          <p class="section-subtitle">Understanding cyber risks empowers young users and guardians to take protective measures.</p>
+        </div>
+
+        <div class="grid-3-col">
+          <div class="card">
+            <div class="card-icon" style="background: #fef2f2; color: var(--danger-red);"><i data-lucide="message-square-warning"></i></div>
+            <h3 class="card-title">Cyberbullying & Trolling</h3>
+            <p class="card-desc">Repeated harassment, offensive comments, rumor spreading, or exclusionary behavior on social media and messaging groups.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="background: #fffbeb; color: var(--warning-amber);"><i data-lucide="user-x"></i></div>
+            <h3 class="card-title">Online Grooming & Predators</h3>
+            <p class="card-desc">Motive-driven strangers establishing fake emotional intimacy with minors to request explicit media or physical meetings.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="background: #eff6ff; color: var(--accent-blue);"><i data-lucide="file-warning"></i></div>
+            <h3 class="card-title">Privacy Leaks & Doxing</h3>
+            <p class="card-desc">Publishing private details, phone numbers, photos, or location data online without consent to intimidate the victim.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="background: #f0fdf4; color: var(--success-green);"><i data-lucide="gamepad-2"></i></div>
+            <h3 class="card-title">Gaming Scams & Gambling</h3>
+            <p class="card-desc">Deceptive in-game reward links, fake skin downloads, and unauthorized microtransactions charging parents' cards.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="background: #fbf1ff; color: #9333ea;"><i data-lucide="binary"></i></div>
+            <h3 class="card-title">Phishing & Malware</h3>
+            <p class="card-desc">Malicious pop-up ads and fake survey links designed to steal passwords, credentials, and access smartphone cameras.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" style="background: #fff7ed; color: #ea580c;"><i data-lucide="clock"></i></div>
+            <h3 class="card-title">Screen Addiction</h3>
+            <p class="card-desc">Unregulated screen hours leading to sleep deprivation, poor physical activity, and social anxiety.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Safety Tips -->
+    <section id="tips" class="section-padding" style="background-color: var(--bg-light-grey);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Best Practices</span>
+          <h2 class="section-title">Practical Online Safety Tips</h2>
+          <p class="section-subtitle">Simple, effective rules for students and adolescents to browse the internet safely.</p>
+        </div>
+
+        <div class="grid-2-col">
+          <div class="card">
+            <h3 class="card-title" style="display: flex; align-items: center; gap: 12px;">
+              <i data-lucide="user" style="color: var(--accent-blue);"></i> For Students & Youth
+            </h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+              <li style="display: flex; gap: 10px;"><strong>1.</strong> Never share passwords, home address, or school details online.</li>
+              <li style="display: flex; gap: 10px;"><strong>2.</strong> Keep social media accounts private and accept requests only from real friends.</li>
+              <li style="display: flex; gap: 10px;"><strong>3.</strong> Don't click unknown links promising free game coins or prizes.</li>
+              <li style="display: flex; gap: 10px;"><strong>4.</strong> Inform an adult immediately if an online stranger makes you uncomfortable.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title" style="display: flex; align-items: center; gap: 12px;">
+              <i data-lucide="users" style="color: var(--primary-navy);"></i> For Parents & Guardians
+            </h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+              <li style="display: flex; gap: 10px;"><strong>1.</strong> Maintain open, non-judgmental conversations about digital experiences.</li>
+              <li style="display: flex; gap: 10px;"><strong>2.</strong> Enable parent controls and safe search modes on home Wi-Fi and phones.</li>
+              <li style="display: flex; gap: 10px;"><strong>3.</strong> Set healthy screen-time limits and device-free zones at bedtime.</li>
+              <li style="display: flex; gap: 10px;"><strong>4.</strong> Monitor debit/credit card permissions for mobile app stores.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Government Initiatives in India -->
+    <section id="initiatives" class="section-padding" style="background-color: var(--surface-white);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">National Framework</span>
+          <h2 class="section-title">Government Initiatives for Child Cyber Safety</h2>
+          <p class="section-subtitle">Official statutory bodies and digital portals established by the Government of India.</p>
+        </div>
+
+        <div class="grid-3-col">
+          <div class="card">
+            <i data-lucide="landmark" style="width: 36px; height: 36px; color: var(--accent-blue); margin-bottom: 16px;"></i>
+            <h3 class="card-title">National Cyber Crime Reporting Portal (NCPCR)</h3>
+            <p class="card-desc">Specialized portal (cybercrime.gov.in) to report cyber offenses, specifically focused on child sexual abuse material and cyber harassment.</p>
+          </div>
+
+          <div class="card">
+            <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent-blue); margin-bottom: 16px;"></i>
+            <h3 class="card-title">I4C - Indian Cyber Crime Coordination Centre</h3>
+            <p class="card-desc">An initiative of MHA to coordinate law enforcement agencies across India for rapid intervention in cyber threats against children.</p>
+          </div>
+
+          <div class="card">
+            <i data-lucide="heart" style="width: 36px; height: 36px; color: var(--accent-blue); margin-bottom: 16px;"></i>
+            <h3 class="card-title">Childline 1098 Services</h3>
+            <p class="card-desc">A 24x7 free national emergency helpline service for children in need of care, protection, and distress response.</p>
+          </div>
+        </div>
+
+        <!-- Emergency Helplines Highlight Banner -->
+        <div class="helpline-banner">
+          <div style="text-align: center;">
+            <h2 style="color: #ffffff; font-size: 2rem; margin-bottom: 8px;">Emergency Helpline Numbers</h2>
+            <p style="color: #cbd5e1; font-size: 1rem;">Free 24x7 toll-free emergency helplines accessible from anywhere in India</p>
+          </div>
+
+          <div class="helpline-grid">
+            <div class="helpline-card">
+              <i data-lucide="phone-call" style="width: 36px; height: 36px; color: #fbbf24; margin: 0 auto;"></i>
+              <div class="helpline-number">1098</div>
+              <div class="helpline-name">Childline India</div>
+              <div class="helpline-desc">24/7 National Emergency for Children in Distress</div>
+            </div>
+
+            <div class="helpline-card">
+              <i data-lucide="shield-alert" style="width: 36px; height: 36px; color: #fbbf24; margin: 0 auto;"></i>
+              <div class="helpline-number">1930</div>
+              <div class="helpline-name">National Cyber Helpline</div>
+              <div class="helpline-desc">Reporting Cyber Crimes & Financial Frauds</div>
+            </div>
+
+            <div class="helpline-card">
+              <i data-lucide="heart-handshake" style="width: 36px; height: 36px; color: #fbbf24; margin: 0 auto;"></i>
+              <div class="helpline-number">181</div>
+              <div class="helpline-name">Women & Child Helpline</div>
+              <div class="helpline-desc">State Emergency & Distress Support Line</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section-padding" style="background-color: var(--bg-light-grey);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Frequently Asked Questions</span>
+          <h2 class="section-title">Clear Answers on Digital Safety</h2>
+          <p class="section-subtitle">Common questions regarding online safety laws and reporting procedures in India.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What should I do immediately if my child is being cyberbullied?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Take screenshots of all abusive messages or posts as evidence. Block the bully on the platform, report the account to the social network, and file an incident report on our portal or call 1930 / 1098.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Are incident reports submitted on this portal confidential?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Yes. All reports submitted via our portal are encrypted and handled with strict confidentiality. Personal identity details are protected under child protection protocols.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What is the minimum age to create social media accounts in India?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Most major platforms (Instagram, Facebook, Snapchat) require users to be at least 13 years old. Under the Digital Personal Data Protection Act (DPDP), parental consent is mandated for processing minors' data.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I report a fake profile pretending to be a student?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              Yes, impersonation and fake profiles violate IT Act guidelines. You can submit details through our Report Incident tool for escalation to authorities.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Feedback Section -->
+    <section id="contact" class="section-padding" style="background-color: var(--surface-white);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reach Us</span>
+          <h2 class="section-title">Get in Touch with Cyber Safety Experts</h2>
+          <p class="section-subtitle">Have questions or need guidance on digital safety initiatives?</p>
+        </div>
+
+        <div class="form-card">
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Your Name</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="name@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" class="form-control" placeholder="e.g. School Awareness Session Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message</label>
+              <textarea id="contactMessage" class="form-control" placeholder="Write your query..." required></textarea>
+            </div>
+            <button type="submit" class="btn-nav btn-primary btn-block">
+              <i data-lucide="send"></i> Send Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <i data-lucide="shield-check" style="width: 32px; height: 32px; color: var(--bright-cyan);"></i>
+          <span class="brand-title" style="color: #ffffff;">KAVACH INDIA</span>
+        </div>
+        <p class="footer-text">
+          A dedicated public awareness and cyber protection platform safeguarding children and adolescents across India from digital threats, harassment, and privacy violations.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About Online Safety</a></li>
+          <li><a href="#threats">Common Threats</a></li>
+          <li><a href="#tips">Safety Guidelines</a></li>
+          <li><a href="report.html">Report Incident</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Emergency Support</h4>
+        <ul class="footer-links">
+          <li><strong>Childline:</strong> 1098 (24x7)</li>
+          <li><strong>Cyber Crime:</strong> 1930</li>
+          <li><strong>Women Helpline:</strong> 181</li>
+          <li><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cyber Portal</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Portals & Login</h4>
+        <ul class="footer-links">
+          <li><a href="login.html">Member Login</a></li>
+          <li><a href="register.html">Register Account</a></li>
+          <li><a href="dashboard.html">User Dashboard</a></li>
+          <li><a href="admin.html">Admin Dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 Kavach Child Cyber Safety Portal India. Public Awareness Platform.</div>
+      <div>Confidential & Secure Protocol | ISO 27001 Compliant Standards</div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript Setup -->
+  <script type="module" src="./auth.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      // Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const navLinks = document.getElementById('navLinks');
+      if (mobileBtn && navLinks) {
+        mobileBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('show');
+        });
+      }
+
+      // FAQ Accordion Toggle
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        question.addEventListener('click', () => {
+          item.classList.toggle('open');
+        });
+      });
+
+      // Contact Form Handler
+      const contactForm = document.getElementById('contactForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          alert('Thank you for contacting Kavach Cyber Safety. Our support team will reach out to your email shortly.');
+          contactForm.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

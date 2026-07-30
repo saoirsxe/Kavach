@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Cyber Incident | Kavach Safety Portal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Top Emergency Ribbon -->
+  <div class="emergency-top-bar">
+    <div><strong>Immediate Emergency Response: Call 1098 or 1930</strong></div>
+    <div class="emergency-helplines">
+      <a href="tel:1098" class="helpline-pill"><i data-lucide="phone"></i> Childline: <strong>1098</strong></a>
+      <a href="tel:1930" class="helpline-pill"><i data-lucide="shield-alert"></i> Cyber Crime: <strong>1930</strong></a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent-blue);"></i>
+        <div class="brand-text">
+          <span class="brand-title">KAVACH INDIA</span>
+          <span class="brand-subtitle">Child & Adolescent Cyber Safety</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        <li><a href="report.html" class="nav-link active">Report Incident</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Report Content -->
+  <main class="main-content section-padding">
+    <div class="container">
+      <div class="form-card" style="max-width: 720px;">
+        <div class="form-header">
+          <div style="width: 60px; height: 60px; background: #fef2f2; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;">
+            <i data-lucide="file-warning" style="width: 32px; height: 32px; color: var(--danger-red);"></i>
+          </div>
+          <h1 class="form-title">Report Online Safety Incident</h1>
+          <p class="form-subtitle">Confidential Reporting Form for Cyberbullying, Online Grooming, Harassment, and Cyber Crimes against Children and Adolescents.</p>
+        </div>
+
+        <div id="reportAlert" class="alert"></div>
+
+        <form id="incidentReportForm">
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+            <div class="form-group">
+              <label class="form-label" for="reporterName">Full Name (Optional / Confidential)</label>
+              <input type="text" id="reporterName" class="form-control" placeholder="Leave blank to report anonymously">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reporterAge">Age of Affected Minor *</label>
+              <input type="number" id="reporterAge" class="form-control" placeholder="e.g. 14" min="1" max="18" required>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+            <div class="form-group">
+              <label class="form-label" for="reporterGender">Gender *</label>
+              <select id="reporterGender" class="form-control" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other / Prefer not to say</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reporterState">State / Union Territory *</label>
+              <select id="reporterState" class="form-control" required>
+                <option value="" disabled selected>Select State</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Assam">Assam</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Delhi NCR">Delhi NCR</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Other State">Other State / UT</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+            <div class="form-group">
+              <label class="form-label" for="incidentType">Incident Category *</label>
+              <select id="incidentType" class="form-control" required>
+                <option value="" disabled selected>Select Category</option>
+                <option value="Cyberbullying & Trolling">Cyberbullying & Trolling</option>
+                <option value="Online Grooming & Sexual Abuse">Online Grooming & Sexual Abuse</option>
+                <option value="Profile Impersonation & Fake Account">Profile Impersonation & Fake Account</option>
+                <option value="Doxing & Privacy Leak">Doxing & Privacy Leak</option>
+                <option value="Gaming Fraud & Financial Scam">Gaming Fraud & Financial Scam</option>
+                <option value="Phishing & Malicious Malware">Phishing & Malicious Malware</option>
+                <option value="Other Threat">Other Online Threat</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="incidentDate">Date of Incident *</label>
+              <input type="date" id="incidentDate" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="incidentDescription">Detailed Description of Incident *</label>
+            <textarea id="incidentDescription" class="form-control" placeholder="Describe what happened, social media platform name, usernames, or website links involved..." required></textarea>
+          </div>
+
+          <div style="background: #eff6ff; padding: 16px; border-radius: var(--radius-sm); font-size: 0.85rem; color: var(--primary-navy); margin-bottom: 24px;">
+            <i data-lucide="shield-check" style="vertical-align: middle; color: var(--accent-blue);"></i>
+            Your privacy is protected. Submitting this form creates a secure record stored in our encrypted database for support escalation.
+          </div>
+
+          <button type="submit" id="submitReportBtn" class="btn-nav btn-primary btn-block" style="padding: 16px; font-size: 1.05rem;">
+            <i data-lucide="send"></i> Submit Confidential Report
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; 2026 Kavach Child Cyber Safety Portal India. All Rights Reserved.</div>
+      <div>Emergency Helplines: 1098 | 1930</div>
+    </div>
+  </footer>
+
+  <script type="module" src="./auth.js"></script>
+  <script type="module" src="./report.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

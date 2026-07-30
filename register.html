@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Account | Kavach Child Cyber Safety Portal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Top Emergency Ribbon -->
+  <div class="emergency-top-bar">
+    <div><strong>National Cyber Safety & Protection Helpline India</strong></div>
+    <div class="emergency-helplines">
+      <a href="tel:1098" class="helpline-pill"><i data-lucide="phone"></i> Childline: <strong>1098</strong></a>
+      <a href="tel:1930" class="helpline-pill"><i data-lucide="shield-alert"></i> Cyber Crime: <strong>1930</strong></a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent-blue);"></i>
+        <div class="brand-text">
+          <span class="brand-title">KAVACH INDIA</span>
+          <span class="brand-subtitle">Child & Adolescent Cyber Safety</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="report.html" class="nav-link">Report Incident</a></li>
+        <li><a href="login.html" class="btn-nav btn-outline">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Register Content -->
+  <main class="main-content section-padding">
+    <div class="container">
+      <div class="form-card">
+        <div class="form-header">
+          <div style="width: 56px; height: 56px; background: var(--light-blue-bg); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px auto;">
+            <i data-lucide="user-plus" style="width: 28px; height: 28px; color: var(--accent-blue);"></i>
+          </div>
+          <h1 class="form-title">Create Account</h1>
+          <p class="form-subtitle">Register to manage reports, access educational resources, and stay updated on cyber safety alerts.</p>
+        </div>
+
+        <div id="authAlert" class="alert"></div>
+
+        <form id="registerForm">
+          <div class="form-group">
+            <label class="form-label" for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="form-control" placeholder="e.g. Ananya Sharma" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="name@example.com" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <input type="password" id="password" class="form-control" placeholder="At least 6 characters" required minlength="6">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" class="form-control" placeholder="Re-enter password" required minlength="6">
+          </div>
+
+          <button type="submit" id="registerSubmitBtn" class="btn-nav btn-primary btn-block" style="margin-top: 10px;">
+            <i data-lucide="shield-check"></i> Create Account
+          </button>
+        </form>
+
+        <div class="auth-footer">
+          Already registered? <a href="login.html">Sign In Here</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; 2026 Kavach Child Cyber Safety Portal India. All Rights Reserved.</div>
+      <div>Helpline: 1098 | 1930</div>
+    </div>
+  </footer>
+
+  <script type="module" src="./auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Kavach - Child & Adolescent Online Safety India",
+  "description": "A national cyber safety and public awareness platform for children and adolescents in India featuring emergency helplines, educational guidelines, incident reporting, and security dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

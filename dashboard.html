@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard | Kavach Cyber Safety Portal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Top Emergency Ribbon -->
+  <div class="emergency-top-bar">
+    <div><strong>National Cyber Safety & Protection Helpline India</strong></div>
+    <div class="emergency-helplines">
+      <a href="tel:1098" class="helpline-pill"><i data-lucide="phone"></i> Childline: <strong>1098</strong></a>
+      <a href="tel:1930" class="helpline-pill"><i data-lucide="shield-alert"></i> Cyber Crime: <strong>1930</strong></a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent-blue);"></i>
+        <div class="brand-text">
+          <span class="brand-title">KAVACH INDIA</span>
+          <span class="brand-subtitle">Child & Adolescent Cyber Safety</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+        <li><a href="report.html" class="btn-nav btn-outline">Report Incident</a></li>
+        <li><a href="#" class="btn-nav btn-danger logout-btn">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Dashboard Container -->
+  <main class="main-content section-padding">
+    <div class="container">
+
+      <div class="dashboard-grid">
+        <!-- Sidebar Profile -->
+        <aside class="dashboard-sidebar">
+          <div class="user-profile-badge">
+            <div class="avatar-circle" id="userInitials">U</div>
+            <div class="profile-name" id="userName">User Profile</div>
+            <div class="profile-email" id="userEmail">loading...</div>
+            <div style="margin-top: 12px;">
+              <span id="userRoleBadge" class="status-tag status-pending">Verified Member</span>
+            </div>
+          </div>
+
+          <div class="sidebar-nav">
+            <div class="sidebar-item active"><i data-lucide="layout-dashboard"></i> Overview</div>
+            <a href="report.html" class="sidebar-item"><i data-lucide="file-plus"></i> Submit Report</a>
+            <div id="adminQuickAccess" style="display: none;">
+              <a href="admin.html" class="sidebar-item" style="color: var(--accent-blue); font-weight: 700; background: var(--light-blue-bg);">
+                <i data-lucide="shield-alert"></i> Admin Console
+              </a>
+            </div>
+            <a href="#" class="sidebar-item logout-btn" style="color: var(--danger-red);"><i data-lucide="log-out"></i> Sign Out</a>
+          </div>
+        </aside>
+
+        <!-- Main Dashboard View -->
+        <div>
+          <!-- Welcome Card -->
+          <div class="card" style="margin-bottom: 30px; background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-blue) 100%); color: var(--surface-white);">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+              <div>
+                <span class="section-tag" style="background: rgba(255,255,255,0.15); color: #38bdf8;">Digital Protection Hub</span>
+                <h2 style="color: #ffffff; font-size: 1.8rem; margin: 8px 0 12px 0;">
+                  Welcome Back, <span id="welcomeUserName">Member</span>!
+                </h2>
+                <p style="color: #cbd5e1; font-size: 0.95rem; max-width: 580px;">
+                  Stay proactive in protecting digital spaces for Indian youth. You can submit confidential incident reports or review your filed cases.
+                </p>
+              </div>
+
+              <div>
+                <a href="report.html" class="btn-nav btn-primary" style="padding: 14px 24px; font-size: 1rem; background: #ffffff; color: var(--primary-navy);">
+                  <i data-lucide="file-warning"></i> Report New Incident
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Safety Reminders Card -->
+          <div class="card" style="margin-bottom: 30px; border-left: 4px solid var(--accent-blue);">
+            <h3 class="card-title" style="display: flex; align-items: center; gap: 10px;">
+              <i data-lucide="shield-alert" style="color: var(--accent-blue);"></i> Cyber Safety Reminders
+            </h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 14px;">
+              <div style="background: #f8fafc; padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--card-border);">
+                <strong>Preserve Evidence:</strong> Always save screenshots, chat logs, and timestamps before reporting cyberbullying or threats.
+              </div>
+              <div style="background: #f8fafc; padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--card-border);">
+                <strong>Confidentiality Assured:</strong> Incident reports are encrypted and accessible strictly by authorized child safety officers.
+              </div>
+            </div>
+          </div>
+
+          <!-- My Incident Reports Table -->
+          <div style="margin-top: 30px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+              <h3 style="color: var(--primary-navy); font-size: 1.3rem;">My Filed Incident Reports</h3>
+              <a href="report.html" class="btn-nav btn-outline" style="font-size: 0.85rem; padding: 6px 14px;">+ New Report</a>
+            </div>
+
+            <div class="table-container">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Ref ID</th>
+                    <th>Incident Category</th>
+                    <th>State</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="userReportsList">
+                  <tr>
+                    <td colspan="5" style="text-align: center; padding: 20px;">Loading your reports...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; 2026 Kavach Child Cyber Safety Portal India. All Rights Reserved.</div>
+      <div>Childline: 1098 | Cyber Crime: 1930</div>
+    </div>
+  </footer>
+
+  <script type="module" src="./auth.js"></script>
+  <script type="module" src="./dashboard.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

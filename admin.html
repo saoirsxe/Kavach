@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Kavach Cyber Safety Portal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Top Emergency Ribbon -->
+  <div class="emergency-top-bar">
+    <div><strong>Kavach Administrative Cyber Incident Management Portal</strong></div>
+    <div class="emergency-helplines">
+      <span class="helpline-pill"><i data-lucide="shield-check"></i> System Status: <strong>ACTIVE</strong></span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <i data-lucide="shield-alert" style="width: 36px; height: 36px; color: var(--danger-red);"></i>
+        <div class="brand-text">
+          <span class="brand-title">KAVACH ADMIN</span>
+          <span class="brand-subtitle">Incident Monitoring Console</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home Portal</a></li>
+        <li><a href="dashboard.html" class="nav-link">User Dashboard</a></li>
+        <li><a href="report.html" class="nav-link">Public Form</a></li>
+        <li><a href="#" class="btn-nav btn-danger logout-btn">Sign Out</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Admin Main Content -->
+  <main class="main-content section-padding">
+    <div class="container">
+
+      <!-- Header & Counters -->
+      <div style="margin-bottom: 30px;">
+        <h1 style="font-size: 2rem; color: var(--primary-navy); margin-bottom: 8px;">Incident Report Management Console</h1>
+        <p style="color: var(--text-muted);">Real-time monitoring and management of child online safety complaints across India.</p>
+      </div>
+
+      <!-- Report Counter Stat Cards -->
+      <div class="grid-3-col" style="margin-bottom: 30px;">
+        <div class="card" style="border-top: 4px solid var(--accent-blue);">
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-light); text-transform: uppercase;">Total Complaints</div>
+          <div id="totalReportsCount" style="font-size: 2.5rem; font-weight: 800; color: var(--primary-navy); margin: 8px 0;">0</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted);">Recorded in Firestore</div>
+        </div>
+
+        <div class="card" style="border-top: 4px solid var(--warning-amber);">
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-light); text-transform: uppercase;">Pending Action</div>
+          <div id="pendingReportsCount" style="font-size: 2.5rem; font-weight: 800; color: var(--warning-amber); margin: 8px 0;">0</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted);">Awaiting review</div>
+        </div>
+
+        <div class="card" style="border-top: 4px solid var(--danger-red);">
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-light); text-transform: uppercase;">Cyberbullying Cases</div>
+          <div id="cyberbullyingCount" style="font-size: 2.5rem; font-weight: 800; color: var(--danger-red); margin: 8px 0;">0</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted);">High frequency category</div>
+        </div>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="filter-bar">
+        <div class="search-box">
+          <i data-lucide="search" style="color: var(--text-light); flex-shrink: 0;"></i>
+          <input type="text" id="searchReportsInput" placeholder="Search by name, state, or keywords...">
+        </div>
+
+        <div style="display: flex; gap: 12px; align-items: center;">
+          <select id="filterTypeSelect" class="form-control" style="width: 240px;">
+            <option value="">All Categories</option>
+            <option value="Cyberbullying & Trolling">Cyberbullying & Trolling</option>
+            <option value="Online Grooming & Sexual Abuse">Online Grooming & Sexual Abuse</option>
+            <option value="Profile Impersonation & Fake Account">Profile Impersonation</option>
+            <option value="Doxing & Privacy Leak">Doxing & Privacy Leak</option>
+            <option value="Gaming Fraud & Financial Scam">Gaming Fraud</option>
+            <option value="Phishing & Malicious Malware">Phishing & Malware</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Reports Master Data Table -->
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Reporter Info</th>
+              <th>Category</th>
+              <th>State</th>
+              <th>Incident Description</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="adminReportsTableBody">
+            <tr>
+              <td colspan="8" style="text-align: center; padding: 24px;">Loading incident report database...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom" style="margin-top:0;">
+      <div>&copy; 2026 Kavach Child Cyber Safety Portal Admin Console. Restricted Authorization.</div>
+      <div>Helpline: 1098 | 1930</div>
+    </div>
+  </footer>
+
+  <script type="module" src="./auth.js"></script>
+  <script type="module" src="./admin.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
